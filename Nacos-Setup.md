@@ -1,7 +1,8 @@
-1 下载
+### 1 下载
 [http://github.com/alibaba/nacos/releases](http://github.com/alibaba/nacos/releases)
 
-2 启动
+### 2 启动
 双击 startup.bat 文件
-
-3 启动成功，可通过 http://127.0.0.1:8848/nacos，打开 nacos 控制台登录界面。默认用户名：nacos，默认密码：nacos
+![https://github.com/Molln/Nacos/blob/master/doc/Nacos%20Console.png](https://github.com/Molln/Nacos/blob/master/doc/Nacos%20Console.png)
+### 3 访问
+启动成功，可通过 http://127.0.0.1:8848/nacos，打开 nacos 控制台登录界面。默认用户名：nacos，默认密码：nacos
